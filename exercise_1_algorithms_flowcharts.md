@@ -1,4 +1,4 @@
-# Exercise 1 — Algorithms and Flowcharts
+# Week 1 — Exercise 1: Algorithms and Flowcharts
 
 This document contains the step-by-step **algorithm** and **flowchart** for each problem in Exercise 1.
 
